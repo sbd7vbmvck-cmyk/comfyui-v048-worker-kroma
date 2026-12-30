@@ -12,6 +12,6 @@ RUN git fetch --all --tags \
 
 # 2. Bake weights from separate Hugging Face repos into ComfyUI model folders
 RUN mkdir -p models/diffusion_models models/loras models/text_encoders models/vae \
-    && wget -q -O models/diffusion_models/kroma-v0.3.1-turbo-opd.safetensors "https://huggingface.co/lodestones/Kroma/resolve/main/kroma-v0.3.1-turbo-opd.safetensors" \
+    && wget -q -O models/diffusion_models/kroma-v0.3.1-turbo-opd-int8-convrot.safetensors "https://huggingface.co/silveroxides/Kroma-Quant/resolve/main/kroma-v0.3.1-turbo-opd-int8-convrot.safetensors" \
     && wget -q -O models/text_encoders/qwen3vl_4b_int8_convrot.safetensors "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_int8_convrot.safetensors" \
     && wget -q -O models/vae/qwen_image_vae.safetensors "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors \
